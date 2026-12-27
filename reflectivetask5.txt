@@ -1,0 +1,11 @@
+I built a Grade Calculator and Report Generator for students using java. The program accepts multiple inputs from students by asking how many students marks grades needed to 
+be recorded. 
+It accepts the marks and assigns the grade and automatically generates the report.txt file.
+
+Challenges I faced:
+Challenge no 1:- How to put the result of all student in one external file then learned about using PrintWriter found it difficult implementing it then i learned the lines by 
+writing comments these comments help me mark and remember what i have learned.
+Challenge no 2:- While studying file handling and required concepts i came across the try-catch which helps in exception handling took many implementation examples i wrote the 
+try- catch.
+
+Overall the fifth task was comparatively easier than task 3 and task 4. 
