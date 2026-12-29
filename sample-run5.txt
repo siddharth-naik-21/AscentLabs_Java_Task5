@@ -1,29 +1,4 @@
-PS C:\Users\naiks\OneDrive\Desktop\Ascentlab_tasks\AscentLabs_Java_Task5> javac taskfive.java
-PS C:\Users\naiks\OneDrive\Desktop\Ascentlab_tasks\AscentLabs_Java_Task5> java taskfive
-Enter number of students: 2
-
-Student 1
-Enter student's name: Siddharth
-Enter marks: 80
-Congratulations you got A
-
-Student 2
-Enter student's name: Aayush
-Enter marks: 95
-Congratulations you got A+
+PS C:\Users\naiks\OneDrive\Desktop\Ascentlab_tasks\AscentLabs_Java_Task5> java taskfive.java
 
 Report generated successfully!
 Check report.txt
-__________
-report.txt 
-
-Student Report
-
-Student Name: Siddharth
-Marks: 80.0
-Percentage: 80.0%
-Grade: A
-Student Name: Aayush
-Marks: 95.0
-Percentage: 95.0%
-Grade: A+
